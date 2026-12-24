@@ -55,14 +55,12 @@ Usage
 git clone <repository-url>
 cd <repository-folder>
 
-2. Specify the Input Image Path
+2. Pick an Image
 
-Update the image_path variable in the script:
-
-image_path = "path/to/your/image.jpg"
+Any colour photo works. Its path goes on the command line.
 
 3. Run the Script
-python image_pipeline.py
+python image_pipeline.py path/to/your/image.jpg
 
 Concepts Covered:
 

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Created on Wed Mar 25 11:10:11 2026
-@author: foyin
+@author: Stephen Omitoki
 """
 
 import cv2
@@ -9,8 +9,12 @@ import numpy as np
 import matplotlib.pyplot as plt
 import sys                      
 
-# Path to the input image
-image_path = "C:/Users/foyin/Downloads/boy.jpg"
+# Path to the input image, given on the command line
+if len(sys.argv) < 2:
+    print("Usage: python image_pipeline.py <image file>")
+    sys.exit()
+
+image_path = sys.argv[1]
 
 # Read the image from disk
 img = cv2.imread(image_path)
